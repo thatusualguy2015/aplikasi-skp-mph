@@ -1,6 +1,6 @@
 # 🏛️ Aplikasi Penyusunan SKP & Matriks Peran Hasil (MPH) Berbasis AI Lokal
 
-Aplikasi web privat dan offline untuk membantu penyusunan **Matriks Peran Hasil (MPH)** dan **Indikator Kinerja Individu (IKI) SKP** Aparatur Sipil Negara (ASN) sesuai dengan ketentuan **Permenpan RB No. 6 Tahun 2022** dan standar nomenklatur **Permen ATR/BPN No. 17 Tahun 2020**.
+Aplikasi web privat dan offline untuk membantu penyusunan **Matriks Peran Hasil (MPH)** dan **Indikator Kinerja Individu (IKI) SKP** Aparatur Sipil Negara (ASN) sesuai dengan ketentuan **Permenpan RB No. 6 Tahun 2022** dan standar nomenklatur SOTK Satker Kanwil Provinsi; 
 
 Aplikasi ini menggunakan model Large Language Model (LLM) yang berjalan **100% lokal/offline** di komputer Anda tanpa memerlukan koneksi internet, sehingga kerahasiaan data kinerja pegawai tetap terjaga aman.
 
