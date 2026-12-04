@@ -9,6 +9,19 @@ OLLAMA_API_URL = f"{OLLAMA_HOST}/api/chat"
 DEFAULT_MODEL = "qwen2.5:7b"  # Explicitly matched with your local tag to prevent 404 registry errors
 ollama_api_bp = Blueprint('ollama_api', __name__)
 
+# Kalau mau pake AI luar tinggal tambah aja kode ini
+# ====================================================
+#AI_MODELS = {
+#    "ollama": ["qwen2.5"],
+#    "gemini": ["gemini-3.6-flash"],
+#    "groq": ["openai/gpt-oss-120b"]
+#}
+# DEFAULT_MODEL = "qwen2.5:7b"
+#ollama_api_bp = Blueprint('ollama_api', __name__)
+#API_KEY_GEMINI = "<masukkan api key di sini>"
+#gemini_client = genai.Client(api_key=API_KEY_GEMINI)
+#GROQ_CLIENT = Groq(api_key="<<masukan api key di sini>")
+
 # Shared prompt template designed to structure the Indonesian bureaucratic matrix cascading alignment
 # Updated to support dual-layer cascading (Kakanwil -> Kabag TU -> Kasubbag)
 #MPH_SYSTEM_PROMPT = (
