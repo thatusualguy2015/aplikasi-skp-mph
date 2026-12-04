@@ -42,3 +42,6 @@ Aplikasi ini menggunakan model Large Language Model (LLM) yang berjalan **100% l
 3. Klik **2 kali** pada file:
    ```text
    1-Installer-Otomatis.bat
+
+### catatan
+kalau installer-otomatis ada yang kelewat install lib-lib di python (untuk komputer fresh install), install aja seperti sqlite3, etc
