@@ -10,7 +10,7 @@
 -Jalankan file OllamaSetup.exe dan ikuti petunjuk di layar hingga selesai.
 -Setelah instalasi selesai, Ollama akan berjalan otomatis di system tray (pojok kanan bawah dekat jam).
 
-4. klik dua kali 1-Installer-Otomatis.bat, tunggu hingga selesai
+4. klik dua kali 1-Installer-Otomatis.bat, tunggu hingga selesai (kalau ada lib-lib lain yang kurang atau belum di install, install aja)
 
 5. klik dua kali 2-Jalankan-Aplikasi.bat, tunggu hingga selesai
 
